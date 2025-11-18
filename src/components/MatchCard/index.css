@@ -1,0 +1,26 @@
+/* Write your CSS here */
+.recentMatchContainer {
+  background-color: #0f172a;
+  color: #ffffff;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  margin: 6px;
+  height: 300px;
+  width: 300px;
+  font-family: 'Bree Serif';
+  padding: 10px;
+}
+.img-recent {
+  width: 150px;
+  height: 150px;
+}
+.won {
+  color: #18ed66;
+}
+.lose {
+  color: #e31a1a;
+}

@@ -1,0 +1,54 @@
+/* Write your CSS here */
+.teamEach {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  color: #ffffff;
+  font-weight: bold;
+  align-items: center;
+  overflow: scroll;
+}
+.banner-size {
+  height: 300px;
+  width: 90%;
+}
+.ulData {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 90%;
+}
+
+
+.rcb-bg {
+  background-image: linear-gradient(to bottom, #1e293b, #d91c1f);
+}
+
+.kkr-bg {
+  background-image: linear-gradient(to bottom, #3b2170, #dcb82c);
+}
+
+.kxp-bg {
+  background-image: linear-gradient(to bottom, #d91c1f, #1e293b);
+}
+
+.csk-bg {
+  background-image: linear-gradient(to bottom, #f7db00, #ffffff33);
+}
+
+.rr-bg {
+  background-image: linear-gradient(to bottom, #13418b, #da237b);
+}
+
+.mi-bg {
+  background-image: linear-gradient(to bottom, #045de9, #09c6f9);
+}
+
+.srh-bg {
+  background-image: linear-gradient(to bottom, #f26d22, #0f172a);
+}
+
+.dc-bg {
+  background-image: linear-gradient(to bottom, #13418b, #4f5db0);
+}
+
